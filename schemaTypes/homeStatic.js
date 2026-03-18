@@ -116,7 +116,7 @@ export default {
       name: 'faq',
       type: 'array',
       title: 'FAQ Section',
-      description: 'Maximum  FAQs (SEO Rich Results)',
+      description: 'Maximum 30 FAQs (SEO Rich Results)',
       of: [
         {
           type: 'object',
@@ -126,18 +126,18 @@ export default {
               name: 'question',
               type: 'string',
               title: 'Question',
-              // validation: (Rule) => Rule.required(),
+              validation: (Rule) => Rule.required(),
             },
             {
               name: 'answer',
               type: 'text',
               title: 'Answer',
-              // validation: (Rule) => Rule.required(),
+              validation: (Rule) => Rule.required(),
             },
           ],
         },
       ],
-      validation: (Rule) => Rule.max(10),
+      validation: (Rule) => Rule.max(30),
     },
   ],
 }
